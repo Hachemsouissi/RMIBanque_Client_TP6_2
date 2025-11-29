@@ -23,7 +23,6 @@ public class BanqueClient {
 
             String info = banque.getInfoCompte(1001);
             System.out.println("info compte 1001 : " + info);
-
             Compte cDuplicate = new Compte(1001, 1000.0);
             System.out.println("tentative doublon : " + banque.creerCompte(cDuplicate));
 
